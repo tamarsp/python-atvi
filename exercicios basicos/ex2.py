@@ -214,3 +214,19 @@ def exemplo14():
         b = c
                 
 exemplo14()
+
+def exemplo15():
+    pais_A = 5000000
+    pais_B = 7000000
+    taxa_A = 0.03
+    taxa_B = 0.02
+    ano = 0
+
+    while pais_A <= pais_B:
+        pais_A += pais_A * taxa_A
+        pais_B += pais_B * taxa_B
+        ano += 1
+
+    print("O país A ultrapassará o país B em", ano, "anos.")
+    
+exemplo15()
